@@ -1,0 +1,51 @@
+PASS guest is sent to login from orders.php
+PASS guest is sent to login from costs.php
+PASS guest is sent to login from earnings.php
+PASS guest is sent to login from profit.php
+PASS guest is sent to login from couriers.php
+PASS guest is sent to login from export.php
+PASS wrong password is rejected
+PASS SQL injection in login is rejected
+PASS courier can log in
+PASS session id changes at login
+PASS order is created
+PASS combined search finds it
+PASS search with other platform excludes it
+PASS detail view shows total
+PASS cost is created
+PASS profit = 12.00 - 5.00
+PASS income per hour = 24.00
+PASS other courier cannot view order
+PASS other courier cannot edit order
+PASS other courier cannot delete order
+PASS ?courier= is ignored for couriers
+PASS export contains only own orders
+PASS courier cannot open manager page
+PASS manager cannot create orders
+PASS manager sees courier's order
+PASS POST without CSRF token is refused
+PASS GET does not delete
+PASS invalid duration_min='0' is rejected
+PASS invalid base_pay='-1' is rejected
+PASS invalid base_pay='abc' is rejected
+PASS invalid area='' is rejected
+PASS invalid area='xxxxxxxxxxxxxxxxxxxx' is rejected
+PASS invalid platform_id='99' is rejected
+PASS invalid delivered_at='2026-02-31T10:00' is rejected
+PASS order is updated and script is escaped
+PASS bad CSV row imports nothing
+PASS non-CSV file name is rejected
+PASS good CSV is imported
+PASS order is deleted
+PASS deleted order gives 404
+PASS cookie remembers month view
+PASS category in use cannot be deleted
+PASS category is created
+PASS registration works
+PASS registration cannot grant manager role
+PASS duplicate e-mail is rejected
+PASS deactivated courier is logged out
+PASS manager deletes courier
+PASS logout ends the session
+
+49/49 passed
